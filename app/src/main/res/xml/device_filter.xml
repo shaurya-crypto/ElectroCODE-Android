@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Raspberry Pi Pico W — MicroPython CDC/ACM mode -->
+    <usb-device vendor-id="11914" product-id="5" />
+    <!-- Raspberry Pi Pico — standard CDC mode -->
+    <usb-device vendor-id="11914" product-id="10" />
+    <!-- Generic CDC/ACM class match (fallback for compatible devices) -->
+    <usb-device class="2" subclass="2" protocol="1" />
+</resources>
